@@ -1,4 +1,4 @@
-package com.blowner
+package com.zaza.brip
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

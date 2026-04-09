@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "720146562975",
+    "project_id": "zaza-ddcf8",
+    "storage_bucket": "zaza-ddcf8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720146562975:android:6f8f3478c467453a3187aa",
+        "android_client_info": {
+          "package_name": "com.zaza.brip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVeaABZh6WceGlDbRwtiW702FA7v9uHpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
